@@ -1,0 +1,17 @@
+{
+    "id": "badang",
+    "title": "Badang",
+    "slug": "badang",
+    "origin": "Johor",
+    "cover-image": "/images/badang/badang.jpg",
+    "pages": [
+        {
+            "text": "...",
+            "image": "/images/badang/badang-1.jpg"
+        },
+        {
+            "text": "...",
+            "image": "/images/badang/badang-2.jpg"
+        }
+    ]
+}
