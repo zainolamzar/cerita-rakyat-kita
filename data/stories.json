@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "title": "Badang",
+        "slug": "badang",
+        "path": "stories/badang.json",
+        "cover": "/images/badang/badang.jpg"
+    }
+]
