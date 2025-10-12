@@ -3,6 +3,8 @@
         "id": 1,
         "title": "Badang",
         "slug": "badang",
+        "origin": "Johor",
+        "description": "Seorang pahlawan yang memiliki kekuatan luar biasa setelah meminum air dari sungai ajaib.",
         "path": "stories/badang.json",
         "cover": "/images/badang/badang.jpg"
     }
